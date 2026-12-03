@@ -1,5 +1,5 @@
 [tools]
-node = "26.13.1"
+node = "26.14.0"
 
 [settings]
 # Ignore tool versions published less than 3 days ago to reduce supply chain
