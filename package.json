@@ -30,11 +30,11 @@
     "escape"
   ],
   "devDependencies": {
-    "@babel/cli": "8.1.4",
-    "@babel/core": "8.1.4",
+    "@babel/cli": "8.1.5",
+    "@babel/core": "8.1.5",
     "@babel/plugin-transform-object-assign": "7.29.7",
-    "@babel/preset-env": "8.1.4",
-    "@babel/register": "8.1.2",
+    "@babel/preset-env": "8.1.5",
+    "@babel/register": "8.1.5",
     "@biomejs/biome": "2.6.9",
     "@vitest/coverage-v8": "5.1.2",
     "rimraf": "6.1.4",
