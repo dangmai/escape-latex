@@ -37,7 +37,7 @@
     "@babel/register": "8.1.8",
     "@biomejs/biome": "2.6.12",
     "@vitest/coverage-v8": "5.1.2",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "vitest": "5.1.2"
   },
   "author": "Dang Mai",
